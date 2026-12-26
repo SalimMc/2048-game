@@ -150,7 +150,7 @@ public class Main extends Application {
         try (BufferedReader reader = new BufferedReader(new FileReader("resources/data/best_score.txt"))) {
             String line = reader.readLine();
             if (line != null) bestScore.set(Integer.parseInt(line.trim()));
-        } catch (IOException _) {
+        } catch (IOException ignored) {
             // If reading fails, default bestScore remains zero
         }
 

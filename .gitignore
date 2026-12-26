@@ -27,3 +27,4 @@ bin/
 .idea/
 .env/
 *.iml
+target/

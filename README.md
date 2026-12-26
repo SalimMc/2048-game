@@ -19,18 +19,20 @@ Combine tiles, reach 2048! 🚀
 ### Requirements
 
 - JDK 21+
-- JavaFX 21 SDK properly configured
+- Maven 3.9+
+
+JavaFX is downloaded automatically by Maven.
 
 ### How to run
 
 Clone the repo:
 
     git clone https://github.com/SalimMc/2048-game.git
-    cd 2048-javafx
+    cd 2048-game
 
 Run with:
 
-    java --module-path /path/to/javafx-sdk-21/lib --add-modules javafx.controls -jar target/2048-javafx.jar
+    mvn javafx:run
 
 ---
 
@@ -38,6 +40,7 @@ Run with:
 
 - `main.java.Main`: main launcher and UI
 - `main.java.game2048.board.GameBoard`: game logic
+- `pom.xml`: Maven build and dependencies
 - `resources/`: styles, images, best score file registration
 
 ---
